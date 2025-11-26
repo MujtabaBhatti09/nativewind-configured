@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "1061160967929",
+    "project_id": "reactauthapp-e96b8",
+    "storage_bucket": "reactauthapp-e96b8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1061160967929:android:afdbb25ebb6e984562cc28",
+        "android_client_info": {
+          "package_name": "com.testnative"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1061160967929-bd2jmlrl8el6bl0l7h5gmm1lig3v0r3v.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAAn5zXg_5MZBf-_kykalTEnsJOvqd_q-I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1061160967929-bd2jmlrl8el6bl0l7h5gmm1lig3v0r3v.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
